@@ -144,7 +144,10 @@ Current supported pilot data formats are Vakaros CSV/VKX and standard GPX tracks
 * `.csv.gz`
 * `.vkx`
 * `.vkx.gz`
+* `.vkx.zip`
 * plain `.gpx` (uncompressed)
+
+`.vkx.zip` is a ZIP container for a VKX track, alongside the gzip variant.
 
 Both are delivered in published TackBar releases. Available debrief evidence
 depends on the data in each track; do not imply that telemetry is equivalent

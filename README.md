@@ -68,7 +68,10 @@ Current pilot support covers Vakaros CSV/VKX and standard GPX tracks:
 - `.csv.gz`
 - `.vkx`
 - `.vkx.gz`
+- `.vkx.zip`
 - plain `.gpx` (uncompressed)
+
+`.vkx.zip` is a ZIP container for a VKX track, alongside the gzip variant.
 
 Available debrief evidence depends on the data in each track. No additional
 formats or integrations are advertised.
