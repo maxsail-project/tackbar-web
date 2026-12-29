@@ -95,6 +95,17 @@ p { max-width: 62ch; }
   .flow-arrow { width: 1.25rem; top: auto; bottom: -2rem; right: calc(50% - .625rem); transform: rotate(90deg); }
 }
 
+/* Product screenshots */
+.product-proof { max-width: 58rem; }
+.demo-visual { width: 100%; }
+.shot { display: block; width: 100%; height: auto; border-radius: 1rem; box-shadow: 0 .8rem 2rem rgb(1 54 99 / 14%); }
+.debrief-context { max-width: 52rem; }
+.debrief-shots { display: grid; gap: clamp(2.5rem, 6vw, 4rem); margin: 2rem 0 3rem; }
+.debrief-shot { margin: 0; }
+.debrief-shot h3 { margin: 0 0 1rem; font-size: clamp(1.15rem, 2.8vw, 1.45rem); font-weight: 650; line-height: 1.4; }
+.workflow-shot { max-width: 44rem; margin: 2rem auto 0; }
+@media (max-width: 35rem) { .shot { border-radius: .6rem; } }
+
 /* Vakaros sharing guide */
 .guide-page { max-width: 58rem; }
 .guide-intro { max-width: 44rem; margin-inline: auto; padding-block: clamp(2.5rem, 7vw, 4.5rem) 2rem; text-align: center; }
