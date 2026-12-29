@@ -136,7 +136,7 @@ tokenised links the website may publish.
 
 General help and contact address:
 
-`maxsail.project@gmail.com`
+`hello@tackbar.eu`
 
 Current supported pilot data formats are Vakaros CSV/VKX and standard GPX tracks:
 

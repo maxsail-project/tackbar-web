@@ -60,7 +60,7 @@ shared TackBar Sessions until you explicitly confirm your participation.
 
 For general help or questions, contact:
 
-**maxsail.project@gmail.com**
+**hello@tackbar.eu**
 
 Current pilot support covers Vakaros CSV/VKX and standard GPX tracks:
 
