@@ -2,7 +2,7 @@
 
 Public website for **TackBar**.
 
-TackBar is an open-source project for dinghy sailors focused on collaborative post-sailing debriefing: bringing sailing sessions together to compare what happened on the water, discuss it, and learn from it.
+TackBar is an open-source project for sailors, coaches, crews and racing teams focused on collaborative post-sailing debriefing: bringing sailing sessions together to compare what happened on the water, discuss it, and learn from it. It began in dinghy sailing, but its purpose is not limited to one class.
 
 **TackBar**
 

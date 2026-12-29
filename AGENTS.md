@@ -4,7 +4,7 @@
 
 This repository contains the public website for **TackBar**.
 
-TackBar is an open-source project for dinghy sailors focused on collaborative post-sailing debriefing.
+TackBar is an open-source project for sailors, coaches, crews and racing teams focused on collaborative post-sailing debriefing. It began in dinghy sailing, but its purpose is not limited to one class.
 
 Main TackBar repository:
 
@@ -260,7 +260,7 @@ The site should feel:
 * simple;
 * human;
 * slightly informal;
-* focused on dinghy sailing rather than generic SaaS.
+* rooted in dinghy sailing and welcoming to sailors across classes rather than generic SaaS.
 
 Prefer:
 
