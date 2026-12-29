@@ -215,6 +215,17 @@ Prefer web platform capabilities over dependencies.
 
 The site must work when served as static files.
 
+### Stylesheet cache version
+
+The version token in every `assets/styles.css?v=<token>` reference is the first
+12 hexadecimal characters of the stylesheet's Git blob hash. Calculate it
+before committing with `git hash-object --path=assets/styles.css assets/styles.css`.
+The token is independent of TackBar application versions.
+
+Every change to `assets/styles.css` must update the token in all four referencing
+HTML pages within the same commit. Validation must check that every stylesheet
+reference uses the same token and that it matches the current stylesheet blob.
+
 ---
 
 ## Structure
