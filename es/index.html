@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://tackbar.eu/es/">
   <meta property="og:site_name" content="TackBar">
-  <link rel="stylesheet" href="../assets/styles.css?v=53a33028b572">
+  <link rel="stylesheet" href="../assets/styles.css?v=11386d010fa1">
   <link rel="icon" href="../assets/logo/tackbar-mark.svg" type="image/svg+xml">
 </head>
 <body>
@@ -101,14 +101,21 @@
     </section>
     <section class="personal-tackbar" aria-labelledby="personal-tackbar-title">
       <h2 id="personal-tackbar-title">Personal TackBar — Tu navegación, siempre a mano.</h2>
-      <ul class="personal-features">
-        <li><strong>My Sessions</strong> — Consulta tu historial de navegación y abre las sesiones disponibles.</li>
-        <li><strong>My Activities</strong> — Revisa las actividades que has compartido y gestiona la información del barco y del dispositivo.</li>
-        <li><strong>My Boats</strong> — Gestiona tus barcos, sus clases, números de vela y tu barco por defecto.</li>
-      </ul>
-      <p>Accede a Personal TackBar mediante tu enlace personal privado. No necesitas contraseña. Guarda el enlace y no lo compartas.</p>
-      <p class="personal-demo">Explora Personal TackBar — <a href="https://app.tackbar.eu/me/usMXC2xmV2A_kSrTNfzEXmexIzMXAk0KDCUTNjdQgc4">Demo Sailor 1</a> · <a href="https://app.tackbar.eu/me/8yPGiY3f_8CPB-3VZEk4jnMVvpLVJzxKbZkkSQtOWQI">Demo Sailor 2</a>.</p>
-      <p class="release-reference">Sigue la evolución de TackBar en GitHub.<br><a href="https://github.com/maxsail-project/tackbar/releases/latest">Última release</a> · <a href="https://github.com/maxsail-project/tackbar/blob/main/CHANGELOG.md">Changelog</a></p>
+      <div class="personal-layout">
+        <div class="personal-copy">
+          <ul class="personal-features">
+            <li><strong>My Sessions</strong> — Consulta tu historial de navegación y abre las sesiones disponibles.</li>
+            <li><strong>My Activities</strong> — Revisa las actividades que has compartido y gestiona la información del barco y del dispositivo.</li>
+            <li><strong>My Boats</strong> — Gestiona tus barcos, sus clases, números de vela y tu barco por defecto.</li>
+          </ul>
+          <p>Accede a Personal TackBar mediante tu enlace personal privado. No necesitas contraseña. Guarda el enlace y no lo compartas.</p>
+          <p class="personal-demo">Explora Personal TackBar — <a href="https://app.tackbar.eu/me/usMXC2xmV2A_kSrTNfzEXmexIzMXAk0KDCUTNjdQgc4">Demo Sailor 1</a> · <a href="https://app.tackbar.eu/me/8yPGiY3f_8CPB-3VZEk4jnMVvpLVJzxKbZkkSQtOWQI">Demo Sailor 2</a>.</p>
+          <p class="release-reference">Sigue la evolución de TackBar en GitHub.<br><a href="https://github.com/maxsail-project/tackbar/releases/latest">Última release</a> · <a href="https://github.com/maxsail-project/tackbar/blob/main/CHANGELOG.md">Changelog</a></p>
+        </div>
+        <figure class="personal-visual">
+          <div class="phone-frame"><img src="../assets/images/tackbar-personal.webp" width="397" height="682" alt="Pantalla de Personal TackBar de Demo Sailor 1 con la última sesión y las secciones My Sessions, My Activities y My Boats plegadas." loading="lazy"></div>
+        </figure>
+      </div>
     </section>
     <section id="pilot" aria-labelledby="pilot-title">
       <h2 id="pilot-title">Únete al piloto de TackBar</h2>
@@ -120,15 +127,19 @@
           <li><strong lang="en">CONFIRM</strong> — Si es tu primera vez en TackBar y el track se procesa correctamente, TackBar intentará enviarte un correo con un enlace personal para consultar las condiciones del piloto y confirmar tu participación.</li>
           <li><strong lang="en">DEBRIEF</strong> — Una vez confirmada tu participación, TackBar intentará enviarte un correo de bienvenida con el enlace a Personal TackBar y el de tu sesión de navegación, cuando estén disponibles.</li>
         </ol>
-        <p><strong>¿Ya participas?</strong> No necesitas volver a confirmar cada nueva actividad mientras tu participación siga activa. TackBar puede enviarte los enlaces tras procesarla correctamente, cuando ambos accesos estén disponibles.</p>
-        <p><strong>Enviar un track no supone dar tu consentimiento.</strong> TackBar puede recibir y procesar la actividad mientras tu consentimiento esté pendiente, pero no la compartirá en TackBar Sessions hasta que confirmes explícitamente tu participación. Mantén en privado tus enlaces de consentimiento y acceso personal.</p>
-        <ul class="pilot-contacts">
-          <li><a href="mailto:share@tackbar.eu">share@tackbar.eu</a> — Envía tus tracks de navegación.</li>
-          <li><a href="mailto:hello@tackbar.eu">hello@tackbar.eu</a> — Consultas o ayuda, también si no recibes un correo.</li>
-        </ul>
-        <p><a href="compartir-vakaros/index.html">Consulta la guía paso a paso para compartir desde Vakaros.</a></p>
-        <p>Soporte actual del piloto: tracks Vakaros CSV/VKX y GPX estándar.<br>Vakaros: <code>.csv</code>, <code>.csv.gz</code>, <code>.vkx</code>, <code>.vkx.gz</code>, <code>.vkx.zip</code>. GPX: <code>.gpx</code> sin comprimir.</p>
-        <p>La evidencia disponible para el debrief depende de los datos contenidos en cada track.</p>
+        <div class="pilot-followup">
+          <p><strong>¿Ya participas?</strong> No necesitas volver a confirmar cada nueva actividad mientras tu participación siga activa. TackBar puede enviarte los enlaces tras procesarla correctamente, cuando ambos accesos estén disponibles.</p>
+          <p class="pilot-consent"><strong>Enviar un track no supone dar tu consentimiento.</strong> TackBar puede recibir y procesar la actividad mientras tu consentimiento esté pendiente, pero no la compartirá en TackBar Sessions hasta que confirmes explícitamente tu participación. Mantén en privado tus enlaces de consentimiento y acceso personal.</p>
+        </div>
+        <div class="pilot-resources">
+          <ul class="pilot-contacts">
+            <li><a href="mailto:share@tackbar.eu">share@tackbar.eu</a> — Envía tus tracks de navegación.</li>
+            <li><a href="mailto:hello@tackbar.eu">hello@tackbar.eu</a> — Consultas o ayuda, también si no recibes un correo.</li>
+          </ul>
+          <p><a href="compartir-vakaros/index.html">Consulta la guía paso a paso para compartir desde Vakaros.</a></p>
+          <p>Soporte actual del piloto: tracks Vakaros CSV/VKX y GPX estándar.<br>Vakaros: <code>.csv</code>, <code>.csv.gz</code>, <code>.vkx</code>, <code>.vkx.gz</code>, <code>.vkx.zip</code>. GPX: <code>.gpx</code> sin comprimir.</p>
+          <p>La evidencia disponible para el debrief depende de los datos contenidos en cada track.</p>
+        </div>
       </div>
     </section>
     <section id="open-source" aria-labelledby="open-source-title">

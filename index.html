@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://tackbar.eu/">
   <meta property="og:site_name" content="TackBar">
-  <link rel="stylesheet" href="assets/styles.css?v=53a33028b572">
+  <link rel="stylesheet" href="assets/styles.css?v=11386d010fa1">
   <link rel="icon" href="assets/logo/tackbar-mark.svg" type="image/svg+xml">
 </head>
 <body>
@@ -101,14 +101,21 @@
     </section>
     <section class="personal-tackbar" aria-labelledby="personal-tackbar-title">
       <h2 id="personal-tackbar-title">Personal TackBar — Your sailing, within reach.</h2>
-      <ul class="personal-features">
-        <li><strong>My Sessions</strong> — Revisit your sailing history and open available sessions.</li>
-        <li><strong>My Activities</strong> — Review your shared activities and manage their boat and device information.</li>
-        <li><strong>My Boats</strong> — Manage your boats, sailing classes, sail numbers and default boat.</li>
-      </ul>
-      <p>Access Personal TackBar through your private personal link. No password required. Keep your link safe.</p>
-      <p class="personal-demo">Explore Personal TackBar — <a href="https://app.tackbar.eu/me/usMXC2xmV2A_kSrTNfzEXmexIzMXAk0KDCUTNjdQgc4">Demo Sailor 1</a> · <a href="https://app.tackbar.eu/me/8yPGiY3f_8CPB-3VZEk4jnMVvpLVJzxKbZkkSQtOWQI">Demo Sailor 2</a>.</p>
-      <p class="release-reference">Follow TackBar development on GitHub.<br><a href="https://github.com/maxsail-project/tackbar/releases/latest">Latest release</a> · <a href="https://github.com/maxsail-project/tackbar/blob/main/CHANGELOG.md">Changelog</a></p>
+      <div class="personal-layout">
+        <div class="personal-copy">
+          <ul class="personal-features">
+            <li><strong>My Sessions</strong> — Revisit your sailing history and open available sessions.</li>
+            <li><strong>My Activities</strong> — Review your shared activities and manage their boat and device information.</li>
+            <li><strong>My Boats</strong> — Manage your boats, sailing classes, sail numbers and default boat.</li>
+          </ul>
+          <p>Access Personal TackBar through your private personal link. No password required. Keep your link safe.</p>
+          <p class="personal-demo">Explore Personal TackBar — <a href="https://app.tackbar.eu/me/usMXC2xmV2A_kSrTNfzEXmexIzMXAk0KDCUTNjdQgc4">Demo Sailor 1</a> · <a href="https://app.tackbar.eu/me/8yPGiY3f_8CPB-3VZEk4jnMVvpLVJzxKbZkkSQtOWQI">Demo Sailor 2</a>.</p>
+          <p class="release-reference">Follow TackBar development on GitHub.<br><a href="https://github.com/maxsail-project/tackbar/releases/latest">Latest release</a> · <a href="https://github.com/maxsail-project/tackbar/blob/main/CHANGELOG.md">Changelog</a></p>
+        </div>
+        <figure class="personal-visual">
+          <div class="phone-frame"><img src="assets/images/tackbar-personal.webp" width="397" height="682" alt="Demo Sailor 1's Personal TackBar screen showing the last session and collapsed My Sessions, My Activities and My Boats sections." loading="lazy"></div>
+        </figure>
+      </div>
     </section>
     <section id="pilot" aria-labelledby="pilot-title">
       <h2 id="pilot-title">Join the TackBar Pilot</h2>
@@ -120,15 +127,19 @@
           <li><strong>CONFIRM</strong> — If you are new to TackBar and your track is successfully processed, TackBar will try to email you a personal link to review the pilot conditions and confirm your participation.</li>
           <li><strong>DEBRIEF</strong> — Once confirmed, TackBar will try to send you a welcome email with your Personal TackBar link and your sailing session link, when available.</li>
         </ol>
-        <p><strong>Already participating?</strong> You do not need to confirm again for each new activity while your participation remains active. TackBar can email you the links after successful processing, when both accesses are usable.</p>
-        <p><strong>Sending a track is not consent.</strong> TackBar may receive and process the activity while your consent is pending, but it will not be shared in TackBar Sessions until you explicitly confirm participation. Keep your consent and personal links private.</p>
-        <ul class="pilot-contacts">
-          <li><a href="mailto:share@tackbar.eu">share@tackbar.eu</a> — Send your sailing tracks.</li>
-          <li><a href="mailto:hello@tackbar.eu">hello@tackbar.eu</a> — Questions or help, including missing emails.</li>
-        </ul>
-        <p><a href="share-vakaros/index.html">See the step-by-step Vakaros sharing guide.</a></p>
-        <p>Current pilot support: Vakaros CSV/VKX and standard GPX tracks.<br>Vakaros: <code>.csv</code>, <code>.csv.gz</code>, <code>.vkx</code>, <code>.vkx.gz</code>, <code>.vkx.zip</code>. GPX: plain <code>.gpx</code>.</p>
-        <p>Available debrief evidence depends on the data contained in each track.</p>
+        <div class="pilot-followup">
+          <p><strong>Already participating?</strong> You do not need to confirm again for each new activity while your participation remains active. TackBar can email you the links after successful processing, when both accesses are usable.</p>
+          <p class="pilot-consent"><strong>Sending a track is not consent.</strong> TackBar may receive and process the activity while your consent is pending, but it will not be shared in TackBar Sessions until you explicitly confirm participation. Keep your consent and personal links private.</p>
+        </div>
+        <div class="pilot-resources">
+          <ul class="pilot-contacts">
+            <li><a href="mailto:share@tackbar.eu">share@tackbar.eu</a> — Send your sailing tracks.</li>
+            <li><a href="mailto:hello@tackbar.eu">hello@tackbar.eu</a> — Questions or help, including missing emails.</li>
+          </ul>
+          <p><a href="share-vakaros/index.html">See the step-by-step Vakaros sharing guide.</a></p>
+          <p>Current pilot support: Vakaros CSV/VKX and standard GPX tracks.<br>Vakaros: <code>.csv</code>, <code>.csv.gz</code>, <code>.vkx</code>, <code>.vkx.gz</code>, <code>.vkx.zip</code>. GPX: plain <code>.gpx</code>.</p>
+          <p>Available debrief evidence depends on the data contained in each track.</p>
+        </div>
       </div>
     </section>
     <section id="open-source" aria-labelledby="open-source-title">

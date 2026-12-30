@@ -68,22 +68,31 @@ p { max-width: 62ch; }
 .product-proof > .demo-data-note { max-width: 52ch; margin: 1rem auto 0; font-size: .8rem; }
 .mobile-context { max-width: 44rem; margin-inline: auto; padding-block: clamp(2rem, 5vw, 3.5rem); text-align: center; }
 .mobile-context h2 { margin-bottom: 1.5rem; }
-.personal-tackbar { max-width: 44rem; margin-inline: auto; padding-block: clamp(2rem, 5vw, 3.5rem); text-align: center; }
-.personal-tackbar p { margin-inline: auto; }
-.personal-features { max-width: 40rem; margin: 1.5rem auto; padding-left: 1.5rem; text-align: left; }
+.personal-tackbar { max-width: 58rem; margin-inline: auto; padding-block: clamp(2rem, 5vw, 3.5rem); }
+.personal-tackbar h2 { text-align: center; }
+.personal-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 15rem); gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+.personal-features { margin: 0 0 1.5rem; padding-left: 1.5rem; }
 .personal-features li + li { margin-top: .75rem; }
 .personal-demo a { display: inline-flex; align-items: center; min-height: 44px; }
+.personal-visual { width: min(100%, 15rem); margin: 0 auto; }
+.phone-frame { overflow: hidden; border: .4rem solid var(--color-navy); border-radius: 1.2rem; background: var(--color-navy); box-shadow: 0 .6rem 1.5rem rgb(1 54 99 / 14%); }
+.phone-frame img { display: block; width: 100%; height: auto; }
 .release-reference { font-size: .8rem; }
-#pilot { max-width: 44rem; margin-inline: auto; padding-block: clamp(2rem, 5vw, 3.5rem); text-align: center; }
-#pilot p { margin-inline: auto; }
-.pilot-intro { margin-bottom: .25rem; }
-.pilot-details { max-width: 40rem; margin: 1.5rem auto 0; text-align: left; }
-.pilot-details p:first-child { margin-top: 0; }
-.pilot-details p:last-child { margin-bottom: 0; }
-.pilot-journey { margin: 0 0 1.5rem; padding-left: 1.5rem; }
-.pilot-journey li + li { margin-top: .75rem; }
-.pilot-contacts { padding-left: 1.5rem; }
-.pilot-contacts li + li { margin-top: .5rem; }
+#pilot { max-width: 52rem; margin-inline: auto; padding-block: clamp(2rem, 5vw, 3.5rem); }
+#pilot h2, .pilot-intro { text-align: center; }
+.pilot-intro { margin: 0 auto; }
+.pilot-details { margin-top: 1.5rem; }
+#pilot .pilot-details p { max-width: none; margin-inline: 0; }
+.pilot-journey { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2rem; margin: 0; padding: 0; list-style: none; counter-reset: pilot-step; }
+.pilot-journey li { position: relative; min-width: 0; padding-left: 2.4rem; counter-increment: pilot-step; }
+.pilot-journey li::before { content: counter(pilot-step); position: absolute; top: .05rem; left: 0; display: grid; place-items: center; width: 1.6rem; height: 1.6rem; border: 1px solid var(--color-navy); border-radius: 50%; font-size: .8rem; font-weight: 750; }
+.pilot-followup { margin-block: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--color-pale); }
+.pilot-followup p:first-child { margin-top: 0; }
+.pilot-consent { padding-left: 1rem; border-left: 3px solid var(--color-navy); }
+.pilot-resources { padding-top: 1rem; border-top: 1px solid var(--color-pale); }
+.pilot-contacts { margin: 0 0 1.25rem; padding: 0; list-style: none; }
+.pilot-contacts li { padding-block: .5rem; }
+.pilot-contacts li + li { border-top: 1px solid var(--color-pale); }
 .contact-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; }
 #open-source { max-width: 40rem; margin-inline: auto; padding-bottom: 2rem; font-size: .85rem; }
 #open-source h2 { font-size: 1.1rem; margin-bottom: .5rem; }
@@ -107,6 +116,8 @@ p { max-width: 62ch; }
   .flow h2 { font-size: 2rem; }
   .flow p { margin-top: .25rem; }
   .flow-arrow { width: 1.25rem; top: auto; bottom: -1.6rem; right: calc(50% - .625rem); transform: rotate(90deg); }
+  .personal-layout, .pilot-journey { grid-template-columns: 1fr; }
+  .personal-visual { margin-top: .5rem; }
 }
 
 /* Product screenshots */
