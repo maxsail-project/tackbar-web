@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://tackbar.eu/">
   <meta property="og:site_name" content="TackBar">
-  <link rel="stylesheet" href="assets/styles.css?v=ec9ea6424906">
+  <link rel="stylesheet" href="assets/styles.css?v=53a33028b572">
   <link rel="icon" href="assets/logo/tackbar-mark.svg" type="image/svg+xml">
 </head>
 <body>
@@ -60,8 +60,6 @@
       <p>Explore a demo sailing session. Replay it, compare the tracks and see how TackBar supports the debrief.</p>
       <div class="actions demo-actions">
         <a class="button" href="https://app.tackbar.eu/s/i_qGEn2LnHUh5nOdj9RtfvZzcwr3zfH3Lf_cbffwmJw">View demo session</a>
-        <a class="tertiary-action" href="https://app.tackbar.eu/me/usMXC2xmV2A_kSrTNfzEXmexIzMXAk0KDCUTNjdQgc4">Demo Sailor 1</a>
-        <a class="tertiary-action" href="https://app.tackbar.eu/me/8yPGiY3f_8CPB-3VZEk4jnMVvpLVJzxKbZkkSQtOWQI">Demo Sailor 2</a>
       </div>
       <div class="perspectives" aria-labelledby="perspectives-title">
         <h3 id="perspectives-title">Different perspectives. One shared debrief.</h3>
@@ -102,19 +100,34 @@
       </figure>
     </section>
     <section class="personal-tackbar" aria-labelledby="personal-tackbar-title">
-      <h2 id="personal-tackbar-title">Your sessions, within reach.</h2>
-      <p>Personal TackBar lets pilot sailors return to the sessions they took part in.</p>
+      <h2 id="personal-tackbar-title">Personal TackBar — Your sailing, within reach.</h2>
+      <ul class="personal-features">
+        <li><strong>My Sessions</strong> — Revisit your sailing history and open available sessions.</li>
+        <li><strong>My Activities</strong> — Review your shared activities and manage their boat and device information.</li>
+        <li><strong>My Boats</strong> — Manage your boats, sailing classes, sail numbers and default boat.</li>
+      </ul>
+      <p>Access Personal TackBar through your private personal link. No password required. Keep your link safe.</p>
+      <p class="personal-demo">Explore Personal TackBar — <a href="https://app.tackbar.eu/me/usMXC2xmV2A_kSrTNfzEXmexIzMXAk0KDCUTNjdQgc4">Demo Sailor 1</a> · <a href="https://app.tackbar.eu/me/8yPGiY3f_8CPB-3VZEk4jnMVvpLVJzxKbZkkSQtOWQI">Demo Sailor 2</a>.</p>
       <p class="release-reference">Follow TackBar development on GitHub.<br><a href="https://github.com/maxsail-project/tackbar/releases/latest">Latest release</a> · <a href="https://github.com/maxsail-project/tackbar/blob/main/CHANGELOG.md">Changelog</a></p>
     </section>
     <section id="pilot" aria-labelledby="pilot-title">
       <h2 id="pilot-title">Join the TackBar Pilot</h2>
-      <p class="pilot-intro">Go sailing, then share your supported activity with:</p>
-      <a class="contact-link" href="mailto:share@tackbar.eu">share@tackbar.eu</a>
+      <p class="pilot-intro">An experimental, voluntary pilot.</p>
       <div class="pilot-details">
-        <p>If this is your first track, TackBar will try to email you at the address you used to send it, with the pilot and privacy information, so you can decide whether you want to take part.</p>
-        <p><strong>Sending a track is not consent.</strong> TackBar may receive and process the activity while your consent is pending, but it will not be shared in TackBar Sessions until you explicitly confirm your participation. Your consent link is personal: keep it private.</p>
+        <ol class="pilot-journey">
+          <li><strong>SAIL</strong> — Go sailing and record your activity.</li>
+          <li><strong>SHARE</strong> — Send one supported track per email from your own email address to <a href="mailto:share@tackbar.eu">share@tackbar.eu</a>.</li>
+          <li><strong>CONFIRM</strong> — If you are new to TackBar and your track is successfully processed, TackBar will try to email you a personal link to review the pilot conditions and confirm your participation.</li>
+          <li><strong>DEBRIEF</strong> — Once confirmed, TackBar will try to send you a welcome email with your Personal TackBar link and your sailing session link, when available.</li>
+        </ol>
+        <p><strong>Already participating?</strong> You do not need to confirm again for each new activity while your participation remains active. TackBar can email you the links after successful processing, when both accesses are usable.</p>
+        <p><strong>Sending a track is not consent.</strong> TackBar may receive and process the activity while your consent is pending, but it will not be shared in TackBar Sessions until you explicitly confirm participation. Keep your consent and personal links private.</p>
+        <ul class="pilot-contacts">
+          <li><a href="mailto:share@tackbar.eu">share@tackbar.eu</a> — Send your sailing tracks.</li>
+          <li><a href="mailto:hello@tackbar.eu">hello@tackbar.eu</a> — Questions or help, including missing emails.</li>
+        </ul>
         <p><a href="share-vakaros/index.html">See the step-by-step Vakaros sharing guide.</a></p>
-        <p>An experimental, voluntary pilot. Current pilot support: Vakaros CSV/VKX and standard GPX tracks.<br>Vakaros: <code>.csv</code>, <code>.csv.gz</code>, <code>.vkx</code>, <code>.vkx.gz</code>, <code>.vkx.zip</code>. GPX: plain <code>.gpx</code>.</p>
+        <p>Current pilot support: Vakaros CSV/VKX and standard GPX tracks.<br>Vakaros: <code>.csv</code>, <code>.csv.gz</code>, <code>.vkx</code>, <code>.vkx.gz</code>, <code>.vkx.zip</code>. GPX: plain <code>.gpx</code>.</p>
         <p>Available debrief evidence depends on the data contained in each track.</p>
       </div>
     </section>

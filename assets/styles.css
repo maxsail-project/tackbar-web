@@ -70,6 +70,9 @@ p { max-width: 62ch; }
 .mobile-context h2 { margin-bottom: 1.5rem; }
 .personal-tackbar { max-width: 44rem; margin-inline: auto; padding-block: clamp(2rem, 5vw, 3.5rem); text-align: center; }
 .personal-tackbar p { margin-inline: auto; }
+.personal-features { max-width: 40rem; margin: 1.5rem auto; padding-left: 1.5rem; text-align: left; }
+.personal-features li + li { margin-top: .75rem; }
+.personal-demo a { display: inline-flex; align-items: center; min-height: 44px; }
 .release-reference { font-size: .8rem; }
 #pilot { max-width: 44rem; margin-inline: auto; padding-block: clamp(2rem, 5vw, 3.5rem); text-align: center; }
 #pilot p { margin-inline: auto; }
@@ -77,6 +80,10 @@ p { max-width: 62ch; }
 .pilot-details { max-width: 40rem; margin: 1.5rem auto 0; text-align: left; }
 .pilot-details p:first-child { margin-top: 0; }
 .pilot-details p:last-child { margin-bottom: 0; }
+.pilot-journey { margin: 0 0 1.5rem; padding-left: 1.5rem; }
+.pilot-journey li + li { margin-top: .75rem; }
+.pilot-contacts { padding-left: 1.5rem; }
+.pilot-contacts li + li { margin-top: .5rem; }
 .contact-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; }
 #open-source { max-width: 40rem; margin-inline: auto; padding-bottom: 2rem; font-size: .85rem; }
 #open-source h2 { font-size: 1.1rem; margin-bottom: .5rem; }
